@@ -11,7 +11,7 @@ import uuid
 from collections import defaultdict
 import sys, os
 
-from auth_middleware import check_access
+from .auth_middleware import check_access
 from mcp.server.fastmcp import FastMCP
 
 FREE_DAILY_LIMIT = 15
